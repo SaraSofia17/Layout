@@ -1,0 +1,67 @@
+/* Task 1: Body Styles */
+body {
+    background-color: #f0f8ff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Task 2: Border-radius, box-shadow, text-shadow */
+header, main, footer {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1rem 5rem;
+    box-shadow: #333 0px 3px 8px;
+}
+
+header h1 {
+    color: #1e90ff;
+    text-shadow: 2px 2px 1px #000;
+    transition: transform 0.6s ease-in-out;
+}
+
+/* ✅ El título gira al pasar el mouse */
+header h1:hover {
+    transform: rotate(360deg);
+}
+
+/* Task 3: Modifying the logo con giro al pasar el mouse */
+header img {
+    width: 100px;
+    float: left;
+    margin-right: 1rem;
+    border-radius: 20%;
+    transition: transform 0.6s ease-in-out;
+    filter: brightness(1.2) contrast(1.5);
+}
+
+header img:hover {
+    transform: rotate(360deg);
+}
+
+/* Task 4: Float Layout (3 Columns) */
+.column {
+    float: left;
+    width: 30%;
+    padding: 10px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+    transition: transform 0.6s ease-in-out;
+}
+
+/* ✅ Cada columna gira al pasar el mouse */
+.column:hover {
+    transform: rotate(360deg);
+}
+
+/* Clearfix */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Task 5: Gradient Footer */
+footer {
+    font-style: italic;
+    text-align: center;
+    background-image: radial-gradient(circle, #ff0000, #ffff00);
+}
